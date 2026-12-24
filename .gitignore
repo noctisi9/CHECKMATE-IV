@@ -1,3 +1,11 @@
-node_modules/
-www/
+.dart_tool/
+build/
 android/
+windows/
+test/
+.metadata
+pubspec.lock
+.flutter-plugins*
+*.iml
+.idea/
+analysis_options.yaml

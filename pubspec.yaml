@@ -1,0 +1,21 @@
+name: checkmate
+publish_to: none
+version: 1.0.0+2
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pieces/
+flutter_launcher_icons:
+  android: true
+  image_path: assets/icon-only.png
+  windows:
+    generate: true
+    icon_size: 256
